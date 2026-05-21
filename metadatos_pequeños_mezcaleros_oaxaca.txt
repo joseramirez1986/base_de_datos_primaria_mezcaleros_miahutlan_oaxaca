@@ -1,0 +1,28 @@
+﻿identifier: pequeños_mezcaleros_oaxaca
+
+title: Estadísticas Censales de Pequeños Mezcaleros de Miahuatlán de Porfirio Díaz, Oaxaca
+
+description: Conjunto de indicadores que miden la percepción fiscal de los pequeños empresarios mezcaleros del municipio de Miahutlán de Porfirio Días, 
+Oaxaca de Juárez. 
+
+modified: 2026-05-06
+
+publisher: Dr. José Gonzalo Ramírez Rosas. 
+
+mbox: jose.ramirez@uppuebla.edu.mx
+
+license: https://www.inegi.org.mx/inegi/terminos.html
+
+dataDictionary: http://gaia.inegi.org.mx/mdm6/docs/geoelectorales/ECEG_CPyV_2020_Metadatos.pdf
+
+keyword: "Miahuatlán de Porfirio Díaz", "Oaxaca", "pequeños productores", "mezcaleros", 
+
+contactPoint: Dr. José Gonzalo Ramírez Rosas. 
+
+temporal: 2024-06-15-2024-12-01
+
+spatial: Miahuatlán de Porfirio Díaz, Oaxaca de Juárez, Estados Unidos Mexicanos
+
+accrualPeriodicity: Única
+
+distribution: https://filehub.ingenieriafinanciera.com.mx/
